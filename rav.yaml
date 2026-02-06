@@ -1,0 +1,10 @@
+scripts:
+  install: pip install -r requirements.txt
+  docker_status:
+    - docker compose ps # 查看服务状态
+  docker_up:
+    - docker compose up -d # 启动服务（按需创建镜像与容器）， 后台运行
+  docker_down:
+    - docker compose down # 停止并删除容器、网络（保存镜像和数据卷）
+  docker_down_delete:
+    - docker compose down -v # 停止并删除容器、网络和数据卷（保存镜像）
