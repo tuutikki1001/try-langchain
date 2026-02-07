@@ -1,3 +1,6 @@
+Try LangChain
+---------------
+
 技术栈：
 - FastAPI + uvicorn 接口服务
 - langchain: 构建chain
@@ -6,5 +9,6 @@
 - redis: 速率限制
 
 使用方式：
-1. 安装python依赖
-2. rav run docker_up 启动应用
+1. pip install 安装依赖
+2. docker compose up -d 启动应用
+3. python main.py 启动服务
